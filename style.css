@@ -1,0 +1,122 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body{
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+/* Form Container */
+form{
+    background:white;
+    width:100%;
+    max-width:500px;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    animation:fadeIn 1s ease-in-out;
+}
+
+/* Heading */
+h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#333;
+    font-size:30px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+}
+
+/* Labels */
+label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+    color:#555;
+}
+
+/* Inputs and Select */
+input[type="text"],
+input[type="email"],
+select{
+    width:100%;
+    padding:12px;
+    border:2px solid #ddd;
+    border-radius:8px;
+    outline:none;
+    margin-bottom:15px;
+    font-size:16px;
+    transition:0.3s;
+}
+
+/* Focus Effect */
+input[type="text"]:focus,
+input[type="email"]:focus,
+select:focus{
+    border-color:#4facfe;
+    box-shadow:0 0 10px rgba(79,172,254,0.4);
+}
+
+/* Radio Buttons */
+input[type="radio"]{
+    margin-right:5px;
+    cursor:pointer;
+}
+
+/* Button */
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#4facfe;
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* Hover Effect */
+button:hover{
+    background:#008cff;
+    transform:translateY(-2px);
+}
+
+/* Active Effect */
+button:active{
+    transform:scale(0.98);
+}
+
+/* Animation */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(-20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Responsive */
+@media(max-width:600px){
+    form{
+        padding:20px;
+    }
+
+    h2{
+        font-size:24px;
+    }
+}
